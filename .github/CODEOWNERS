@@ -1,4 +1,4 @@
-* @ethereum-optimism/evm-safety
+* @ethereum-optimism/protocol
 
 /.github/ @ethereum-optimism/cloud-security
 /.github/workflows/     @ethereum-optimism/cloud-security
